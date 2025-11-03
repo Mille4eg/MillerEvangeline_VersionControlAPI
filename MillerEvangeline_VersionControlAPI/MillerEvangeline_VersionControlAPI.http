@@ -1,0 +1,6 @@
+@MillerEvangeline_VersionControlAPI_HostAddress = http://localhost:5208
+
+GET {{MillerEvangeline_VersionControlAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
